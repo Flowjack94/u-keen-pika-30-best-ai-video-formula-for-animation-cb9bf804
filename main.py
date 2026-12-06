@@ -20,6 +20,8 @@ ENTRY = """AI ANIMATION FORMULA
 
 
 def main():
+    # Entry gate: the competition caps the formula at 1000 chars.
+    assert 1 <= len(ENTRY) <= 1000, "entry must be 1-1000 chars"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
